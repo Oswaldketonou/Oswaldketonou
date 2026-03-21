@@ -12,7 +12,7 @@ I specialize in:
 - Process optimization and workflow improvement  
 - Data storytelling for non‑technical stakeholders  
 
-I’m currently building a portfolio of dashboards and case studies through WaldoSphere Group LLC, where I help small businesses uncover insights that improve efficiency, profitability, and decision‑making.
+I’m currently building a portfolio of dashboards and case studies through WaldoSphere Group, where I help small businesses uncover insights that improve efficiency, profitability, and decision‑making.
 
 ---
 
